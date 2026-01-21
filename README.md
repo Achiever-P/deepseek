@@ -2,7 +2,7 @@
 
 A full-stack AI chat application built using Next.js, inspired by Deep Seek’s conversational AI platform. This project replicates core AI chat features such as multi-chat sessions, persistent chat history, secure authentication, and a modern, responsive UI with rich markdown and code rendering.
 
-![IMG_20260121_160801](https://github.com/user-attachments/assets/2126d1ba-4b85-45dd-9346-1b7e56693b3e)
+<img width="1738" height="912" alt="Screenshot 2025-07-19 073917" src="https://github.com/user-attachments/assets/ea4573c3-ea2b-4375-bd58-aa916cb4d649" />
 
 ---
 
